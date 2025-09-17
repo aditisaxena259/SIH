@@ -1,0 +1,21 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+env/
+venv/
+.env
+
+# System files
+.DS_Store
+
+# Build / logs
+*.log
+
+# Local data files
+*.mp4
+*.csv
+*.json
